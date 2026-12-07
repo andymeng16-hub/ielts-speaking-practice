@@ -1,0 +1,1019 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7fb">
+  <meta name="description" content="IELTS Speaking P2/P3 随机练习：抽取 Part 2 题目，并逐条抽取对应 Part 3 问题。">
+  <title>IELTS Speaking · 随机抽题</title>
+  <style>
+:root {
+  color-scheme: light;
+  --ink: #202a3b;
+  --muted: #7c8798;
+  --soft-muted: #a6afbd;
+  --line: #e8ebf1;
+  --paper: #ffffff;
+  --canvas: #f6f7fb;
+  --blue: #4358e8;
+  --blue-dark: #3348d3;
+  --blue-soft: #eef0ff;
+  --mint: #e8f7f3;
+  --mint-ink: #287b68;
+  --gold: #d5a74e;
+  --shadow: 0 18px 48px rgba(34, 48, 87, .07);
+  font-family: 'DM Sans', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--canvas); color: var(--ink); min-width: 320px; }
+button, input { font: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; }
+.page-shell { width: min(1120px, calc(100% - 48px)); margin: 0 auto; }
+
+.topbar { height: 78px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(221, 225, 235, .75); }
+.brand { display: inline-flex; gap: 12px; align-items: center; color: inherit; text-decoration: none; }
+.brand-mark { width: 34px; height: 34px; border-radius: 11px; display: flex; align-items: end; justify-content: center; gap: 3px; padding: 8px 9px; background: var(--blue); transform: rotate(-4deg); box-shadow: 0 5px 12px rgba(67, 88, 232, .2); }
+.brand-mark i { display: block; width: 3px; border-radius: 4px; background: white; transform: rotate(4deg); }
+.brand-mark i:nth-child(1) { height: 9px; }.brand-mark i:nth-child(2) { height: 14px; }.brand-mark i:nth-child(3) { height: 11px; }
+.brand-copy { display: grid; gap: 1px; }.brand-copy strong { font-size: 14px; letter-spacing: -.03em; }.brand-copy small { color: #8b94a4; font-weight: 700; font-size: 8px; letter-spacing: .16em; }
+.topbar-note { display: flex; gap: 9px; align-items: center; color: #788395; font-size: 12px; }
+.online-dot, .helper-dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #47b894; box-shadow: 0 0 0 4px rgba(71, 184, 148, .12); }
+
+.hero { position: relative; overflow: hidden; min-height: 272px; margin: 28px 0 20px; padding: 42px 48px; border: 1px solid #e9ebf5; border-radius: 22px; background: linear-gradient(110deg, #fff 0%, #fbfbff 57%, #f2f3ff 100%); display: flex; align-items: center; justify-content: space-between; gap: 36px; }
+.hero-copy { position: relative; z-index: 1; max-width: 590px; }
+.eyebrow, .section-kicker { margin: 0; color: #929aab; font-size: 10px; font-weight: 700; letter-spacing: .16em; }
+.eyebrow { display: flex; align-items: center; gap: 9px; color: #6874bd; }
+.eyebrow-line { width: 18px; height: 1px; background: #7d89e7; }
+.hero h1 { margin: 14px 0 12px; font-size: clamp(34px, 4vw, 48px); line-height: 1.16; letter-spacing: -.055em; font-weight: 700; }
+.hero h1 em { color: var(--blue); font-style: normal; }
+.hero-description { max-width: 490px; margin: 0; color: #788395; font-size: 13px; line-height: 1.9; }
+.hero-stats { z-index: 1; display: flex; gap: 10px; margin-right: 20px; }
+.stat-card { width: 110px; padding: 17px 14px 16px; border: 1px solid rgba(227, 229, 242, .9); border-radius: 14px; background: rgba(255,255,255,.82); box-shadow: 0 8px 22px rgba(55, 67, 129, .035); }
+.stat-card strong { display: block; color: var(--blue); font-size: 25px; line-height: 1; letter-spacing: -.06em; }.stat-card span { display: block; margin-top: 9px; color: #9099a8; font-size: 10px; }
+.hero-orbit { position: absolute; display: block; border: 1px solid rgba(94, 109, 230, .08); border-radius: 50%; pointer-events: none; }.orbit-one { width: 390px; height: 390px; right: 130px; top: -270px; }.orbit-two { width: 500px; height: 500px; right: -140px; top: 60px; }
+
+.library-bar { position: relative; display: flex; align-items: center; gap: 26px; padding: 17px 20px; margin-bottom: 16px; background: var(--paper); border: 1px solid var(--line); border-radius: 15px; box-shadow: 0 6px 22px rgba(34, 48, 87, .025); }
+.library-label { min-width: 104px; display: grid; gap: 4px; }.library-label strong { font-size: 13px; }
+.filter-tabs { display: flex; align-items: center; padding: 4px; border-radius: 10px; background: #f5f6f9; gap: 2px; }
+.filter-tab { display: inline-flex; align-items: center; gap: 7px; border: 0; padding: 8px 12px; border-radius: 8px; background: transparent; color: #778193; font-size: 11px; transition: .18s ease; }
+.filter-tab span { color: #a1aaba; font-size: 10px; }.filter-tab:hover { color: var(--ink); }.filter-tab.is-active { background: white; color: var(--blue); box-shadow: 0 2px 7px rgba(35, 48, 77, .08); font-weight: 700; }.filter-tab.is-active span { color: var(--blue); }
+.search-box { height: 37px; display: flex; align-items: center; gap: 8px; padding: 0 9px 0 11px; margin-left: auto; border: 1px solid #e9ebf1; border-radius: 9px; color: #9ba4b2; background: #fff; }
+.search-box svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; }.search-box input { width: 135px; border: 0; outline: 0; color: var(--ink); background: transparent; font-size: 11px; }.search-box input::placeholder { color: #aab2be; }.search-box kbd { min-width: 18px; height: 19px; display: grid; place-items: center; border: 1px solid #e7e9ef; border-radius: 5px; background: #f8f9fb; font-family: inherit; font-size: 10px; }
+.search-results { position: absolute; z-index: 4; top: calc(100% + 8px); right: 18px; width: min(460px, calc(100vw - 48px)); overflow: hidden; border: 1px solid #e5e8ef; border-radius: 12px; background: #fff; box-shadow: 0 16px 36px rgba(33, 45, 76, .14); }
+.search-results[hidden] { display: none; }
+.search-results-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 12px 14px 10px; border-bottom: 1px solid #f0f1f4; }
+.search-results-head strong { color: #4e5dc5; font-size: 11px; }
+.search-results-head span { color: #9ba4b2; font-size: 9px; }
+.search-results-list { max-height: 280px; overflow-y: auto; padding: 5px; }
+.search-result { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 10px 9px; border: 0; border-radius: 8px; text-align: left; background: transparent; transition: background .15s ease; }
+.search-result:hover, .search-result:focus-visible { background: #f5f6ff; }
+.search-result-copy { min-width: 0; display: grid; gap: 4px; }
+.search-result-copy strong { overflow: hidden; color: #354054; font-size: 11px; font-weight: 600; text-overflow: ellipsis; white-space: nowrap; }
+.search-result-copy small { overflow: hidden; color: #98a1af; font-size: 9px; text-overflow: ellipsis; white-space: nowrap; }
+.search-result-meta { flex: 0 0 auto; color: #6472da; font-size: 9px; white-space: nowrap; }
+.search-result-meta.is-retained { color: #a17d49; }
+.search-empty { margin: 0; padding: 17px 12px 20px; color: #8f99a8; font-size: 11px; text-align: center; }
+
+.practice-grid { display: grid; grid-template-columns: 1.08fr .92fr; gap: 16px; align-items: stretch; }
+.practice-card { min-height: 464px; display: flex; flex-direction: column; padding: 25px 27px 22px; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); box-shadow: 0 7px 24px rgba(34, 48, 87, .035); }
+.p3-card { background: linear-gradient(145deg, #fff 0%, #fff 64%, #f8fbff 100%); }
+.card-topline { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 19px; border-bottom: 1px solid #f0f1f5; }
+.part-heading { display: flex; gap: 11px; align-items: center; }.part-icon { width: 37px; height: 37px; display: grid; place-items: center; border-radius: 11px; font-size: 12px; font-weight: 700; }.p2-icon { color: #4559d9; background: #eff0ff; }.p3-icon { color: #2f8570; background: #eaf7f2; }
+.part-heading .section-kicker { font-size: 8px; letter-spacing: .15em; }.part-heading h2 { margin: 2px 0 0; font-size: 17px; line-height: 1.1; letter-spacing: -.03em; }
+.round-label, .linked-label { padding: 6px 9px; border-radius: 20px; color: #98a1af; background: #f7f8fa; font-size: 10px; white-space: nowrap; }.linked-label { color: #518474; background: #edf8f4; }.link-symbol { padding-right: 3px; font-size: 14px; }
+.topic-area { flex: 1; padding: 21px 0 18px; }.topic-meta { display: flex; align-items: center; gap: 8px; }.topic-badge { padding: 5px 9px; border-radius: 6px; background: #f0f1ff; color: #5666d5; font-size: 10px; font-weight: 600; }.topic-badge.is-retained { color: #9b7440; background: #fbf4e8; }.topic-number { color: #aab1be; font-size: 10px; letter-spacing: .04em; }
+.topic-area h3 { margin: 14px 0 17px; font-size: clamp(21px, 2.2vw, 26px); line-height: 1.38; letter-spacing: -.045em; font-weight: 700; }
+.prompt-box { min-height: 129px; padding: 16px 17px; border-left: 2px solid #9ba5f1; border-radius: 0 10px 10px 0; background: #f8f8ff; color: #5f697b; font-size: 12px; line-height: 1.85; }
+.prompt-box .prompt-lead { margin: 0; color: #465165; font-weight: 600; }.cue-block { margin-top: 12px; padding-top: 10px; border-top: 1px solid #e9eaf6; }.cue-label { color: #838fcf; font-size: 9px; font-weight: 700; letter-spacing: .11em; text-transform: uppercase; }.cue-block p { margin: 5px 0 0; }.cue-list { display: grid; gap: 4px; margin: 7px 0 0; padding-left: 17px; color: #5f697b; }.cue-list li { padding-left: 2px; }.cue-list li::marker { color: #7885e7; font-size: 10px; }.empty-copy { margin: 0; color: #929bac; }
+.timer-panel { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 16px; margin: 0 0 16px; padding: 13px 14px; border: 1px solid #e9ebf5; border-radius: 12px; background: linear-gradient(110deg, #fafaff, #fff); transition: background .2s ease, border-color .2s ease; }
+.timer-main { min-width: 0; display: grid; gap: 5px; }
+.timer-phase-line { display: flex; align-items: center; gap: 7px; min-width: 0; }
+.timer-indicator { width: 7px; height: 7px; flex: 0 0 7px; border-radius: 50%; background: #6675e6; box-shadow: 0 0 0 4px rgba(67, 88, 232, .1); }
+.timer-phase-line strong { color: #4859cd; font-size: 10px; white-space: nowrap; }
+.timer-plan { overflow: hidden; color: #9aa3b1; font-size: 9px; white-space: nowrap; text-overflow: ellipsis; }
+.timer-scrubber-wrap { position: relative; height: 20px; display: flex; align-items: center; touch-action: pan-y; }
+.timer-track { position: absolute; z-index: 0; top: 50%; right: 0; left: 0; height: 4px; overflow: hidden; border-radius: 5px; background: #e9ebf5; transform: translateY(-50%); pointer-events: none; }
+.timer-track span { width: 0; height: 100%; display: block; border-radius: inherit; background: #6575e8; transition: width .15s linear, background .2s ease; }
+.timer-scrubber { position: relative; z-index: 1; width: 100%; height: 20px; margin: 0; appearance: none; -webkit-appearance: none; background: transparent; cursor: grab; touch-action: pan-y; }
+.timer-scrubber:active { cursor: grabbing; }
+.timer-scrubber:disabled { cursor: not-allowed; }
+.timer-scrubber::-webkit-slider-runnable-track { height: 4px; background: transparent; }
+.timer-scrubber::-moz-range-track { height: 4px; background: transparent; }
+.timer-scrubber::-webkit-slider-thumb { width: 14px; height: 14px; margin-top: -5px; appearance: none; -webkit-appearance: none; border: 2px solid #fff; border-radius: 50%; background: #5367df; box-shadow: 0 1px 5px rgba(39, 51, 98, .28); }
+.timer-scrubber::-moz-range-thumb { width: 10px; height: 10px; border: 2px solid #fff; border-radius: 50%; background: #5367df; box-shadow: 0 1px 5px rgba(39, 51, 98, .28); }
+.timer-scrubber:focus-visible { outline: none; }
+.timer-scrubber:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 4px rgba(67, 88, 232, .2); }
+.timer-scrubber:focus-visible::-moz-range-thumb { box-shadow: 0 0 0 4px rgba(67, 88, 232, .2); }
+.timer-scale { display: flex; justify-content: space-between; gap: 5px; color: #a1a9b6; font-size: 8px; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.timer-scale span:nth-child(2) { color: #8f98a8; text-align: center; }
+.timer-controls { display: flex; flex-direction: column; align-items: flex-end; gap: 7px; }
+.timer-clock { color: #4053d1; font-size: 24px; line-height: 1; font-weight: 700; letter-spacing: -.045em; font-variant-numeric: tabular-nums; }
+.timer-buttons { display: flex; align-items: center; gap: 9px; }
+.timer-toggle, .timer-reset { border: 0; background: transparent; font-size: 9px; font-weight: 600; white-space: nowrap; }
+.timer-toggle { padding: 6px 9px; border-radius: 7px; color: #fff; background: #5367df; }
+.timer-toggle:hover:not(:disabled) { background: #3f54d0; }
+.timer-toggle:disabled { opacity: .5; }
+.timer-reset { padding: 5px 1px; color: #8993a3; }
+.timer-reset:hover:not(:disabled) { color: #4558d5; }
+.timer-reset:disabled { color: #c4cad2; }
+.timer-panel[data-phase="speak"] { border-color: #e2f0ec; background: linear-gradient(110deg, #f6fcf9, #fff); }
+.timer-panel[data-phase="speak"] .timer-indicator { background: #42a88c; box-shadow: 0 0 0 4px rgba(61, 165, 138, .12); }
+.timer-panel[data-phase="speak"] .timer-phase-line strong, .timer-panel[data-phase="speak"] .timer-clock { color: #2f8d76; }
+.timer-panel[data-phase="speak"] .timer-track { background: #e3f0eb; }
+.timer-panel[data-phase="speak"] .timer-track span { background: #45aa8e; }
+.timer-panel[data-phase="speak"] .timer-scrubber::-webkit-slider-thumb { background: #3da58a; }
+.timer-panel[data-phase="speak"] .timer-scrubber::-moz-range-thumb { background: #3da58a; }
+.timer-panel[data-phase="speak"] .timer-toggle { background: #3da58a; }
+.timer-panel[data-phase="speak"] .timer-toggle:hover:not(:disabled) { background: #2f9278; }
+.timer-panel[data-phase="done"] { border-color: #e6eaf0; background: #fafbfc; }
+.timer-panel[data-phase="done"] .timer-indicator { background: #9aa4b2; box-shadow: 0 0 0 4px rgba(134, 145, 161, .1); }
+.timer-panel[data-phase="done"] .timer-phase-line strong, .timer-panel[data-phase="done"] .timer-clock { color: #798596; }
+.timer-panel[data-phase="done"] .timer-track span { background: #9aa4b2; }
+.timer-panel[data-phase="done"] .timer-scrubber::-webkit-slider-thumb { background: #909aa9; }
+.timer-panel[data-phase="done"] .timer-scrubber::-moz-range-thumb { background: #909aa9; }
+.card-bottom { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 16px; border-top: 1px solid #f0f1f5; }.helper-copy { margin: 0; color: #9aa3b0; font-size: 10px; line-height: 1.6; }.helper-dot { width: 6px; height: 6px; margin: 0 5px 1px 0; box-shadow: none; }.p3-dot { background: #53b99a; }
+.primary-button, .secondary-button { height: 42px; display: inline-flex; align-items: center; justify-content: center; gap: 13px; padding: 0 15px; border: 0; border-radius: 10px; color: white; background: var(--blue); box-shadow: 0 5px 12px rgba(67, 88, 232, .16); font-size: 11px; font-weight: 700; white-space: nowrap; transition: background .16s ease, transform .16s ease, box-shadow .16s ease; }.primary-button:hover:not(:disabled), .secondary-button:hover:not(:disabled) { background: var(--blue-dark); transform: translateY(-1px); box-shadow: 0 7px 16px rgba(67, 88, 232, .2); }.primary-button:disabled { opacity: .55; box-shadow: none; }.primary-button svg, .secondary-button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.p3-content { flex: 1; display: flex; flex-direction: column; }.p3-context { display: flex; flex-direction: column; gap: 5px; padding: 19px 0 15px; }.context-label { color: #a2aab7; font-size: 9px; letter-spacing: .1em; text-transform: uppercase; }.p3-context strong { color: #587c73; font-size: 12px; font-weight: 600; }
+.p3-question-panel { flex: 1; min-height: 220px; display: flex; flex-direction: column; padding: 20px 19px 16px; border: 1px solid #e9f1ef; border-radius: 13px; background: linear-gradient(145deg, #f8fcfa, #fbfcff); }.question-index { color: #78a191; font-size: 9px; font-weight: 700; letter-spacing: .13em; }.p3-question { flex: 1; display: flex; align-items: center; margin: 14px 0 21px; color: #303b4d; font-size: clamp(16px, 1.8vw, 20px); line-height: 1.65; font-weight: 500; letter-spacing: -.02em; }.p3-question.is-empty { color: #a1aab6; font-size: 13px; font-weight: 400; }.p3-progress-row { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 8px; color: #85918f; font-size: 9px; }.p3-progress-row span:last-child { color: #a6b0ad; }.progress-track { height: 4px; overflow: hidden; border-radius: 4px; background: #e7efeb; }.progress-track span { width: 0; height: 100%; display: block; border-radius: inherit; background: #55b598; transition: width .25s ease; }
+.p3-bottom { align-items: flex-end; }.p3-actions { display: flex; align-items: center; gap: 10px; }.text-button { padding: 8px 0; border: 0; color: #89939f; background: transparent; font-size: 10px; white-space: nowrap; }.text-button:hover:not(:disabled) { color: var(--blue); }.text-button:disabled { color: #c0c6cf; }.secondary-button { height: 39px; background: #3da58a; box-shadow: 0 5px 12px rgba(61, 165, 138, .15); }.secondary-button:hover:not(:disabled) { background: #2f9278; box-shadow: 0 7px 16px rgba(61, 165, 138, .2); }.secondary-button:disabled { color: #bac2c8; background: #e7eceb; box-shadow: none; }
+.practice-mark { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 12px; margin: 0 0 15px; border: 1px solid #edf0f5; border-radius: 10px; background: #fbfcfe; }
+.practice-mark-info { min-width: 0; display: flex; align-items: baseline; flex-wrap: wrap; gap: 5px 9px; }
+.practice-mark-label { color: #9aa3b0; font-size: 9px; }
+.practice-mark-info strong { color: #46536a; font-size: 10px; }
+.rating-status { color: #a0a9b5; font-size: 9px; }
+.rating-actions { display: flex; flex: 0 0 auto; gap: 6px; }
+.rating-button { padding: 7px 9px; border: 1px solid #e6e9ef; border-radius: 7px; color: #737f91; background: #fff; font-size: 9px; font-weight: 600; white-space: nowrap; transition: .15s ease; }
+.rating-button:hover:not(:disabled) { transform: translateY(-1px); }
+.rating-button:disabled { cursor: not-allowed; opacity: .48; }
+.rating-good:hover:not(:disabled), .rating-good.is-selected { border-color: #b9e2d5; color: #287b68; background: #edf8f4; }
+.rating-practice:hover:not(:disabled), .rating-practice.is-selected { border-color: #f0d7b0; color: #946c35; background: #fcf5e9; }
+.history-panel { margin: 16px 0 0; padding: 22px 25px 20px; border: 1px solid var(--line); border-radius: 17px; background: #fff; box-shadow: 0 7px 24px rgba(34, 48, 87, .035); }
+.history-heading { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding-bottom: 15px; border-bottom: 1px solid #f0f1f5; }
+.history-heading h2 { margin: 3px 0 0; color: var(--ink); font-size: 17px; letter-spacing: -.03em; }
+.history-heading p { margin: 0; color: #9aa3b1; font-size: 9px; text-align: right; }
+.history-summary { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; padding: 15px 0; }
+.history-stat { display: flex; align-items: baseline; gap: 7px; padding: 10px 12px; border: 1px solid #eceef3; border-radius: 10px; background: #fafbfc; }
+.history-stat span { margin-right: auto; color: #8993a2; font-size: 10px; }
+.history-stat strong { color: #4358e8; font-size: 19px; font-variant-numeric: tabular-nums; letter-spacing: -.04em; }
+.history-stat small { color: #a0a9b5; font-size: 9px; }
+.history-stat.good-stat strong { color: #388c73; }
+.history-stat.practice-stat strong { color: #a17b45; }
+.history-list { display: grid; }
+.history-empty { margin: 0; padding: 14px 0 3px; color: #a0a9b5; font-size: 10px; text-align: center; }
+.history-entry { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 11px 2px; border-bottom: 1px solid #f2f3f6; }
+.history-entry:last-child { border-bottom: 0; }
+.history-entry-main { min-width: 0; display: grid; gap: 4px; }
+.history-entry-main strong { overflow: hidden; color: #455166; font-size: 11px; font-weight: 600; text-overflow: ellipsis; white-space: nowrap; }
+.history-entry-main time { color: #a0a8b4; font-size: 9px; }
+.history-entry-side { flex: 0 0 auto; display: flex; align-items: center; gap: 12px; }
+.history-entry-count { color: #9ba4b0; font-size: 9px; white-space: nowrap; }
+.history-badge { padding: 5px 8px; border-radius: 15px; color: #9aa3af; background: #f3f4f6; font-size: 9px; white-space: nowrap; }
+.history-badge.is-good { color: #2f806a; background: #eaf7f2; }
+.history-badge.is-practice { color: #936d39; background: #fbf3e5; }
+
+.page-footer { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 21px 2px 28px; color: #9aa3b1; font-size: 10px; }.page-footer > div { display: flex; align-items: center; gap: 8px; white-space: nowrap; }.page-footer p { margin: 0; text-align: right; }.footer-mark { width: 18px; height: 18px; display: grid; place-items: center; border-radius: 6px; color: #6573df; background: #e9ebff; font-size: 10px; font-weight: 700; }
+.toast { position: fixed; z-index: 5; left: 50%; bottom: 24px; max-width: calc(100% - 32px); padding: 11px 16px; border: 1px solid #e7e9f0; border-radius: 10px; color: #425066; background: white; box-shadow: var(--shadow); font-size: 12px; opacity: 0; transform: translate(-50%, 12px); pointer-events: none; transition: .22s ease; }.toast.is-visible { opacity: 1; transform: translate(-50%, 0); }
+
+button:focus-visible, input:focus-visible { outline: 3px solid rgba(67, 88, 232, .25); outline-offset: 2px; }
+@media (max-width: 860px) { .hero { padding: 35px 30px; }.hero-stats { margin-right: 0; }.practice-grid { grid-template-columns: 1fr; }.practice-card { min-height: 410px; }.p3-question-panel { min-height: 190px; } }
+@media (max-width: 620px) { .page-shell { width: min(100% - 28px, 540px); }.topbar { height: 66px; }.topbar-note { font-size: 10px; }.hero { display: block; min-height: auto; margin-top: 18px; padding: 28px 22px 22px; border-radius: 17px; }.hero h1 { font-size: 36px; }.hero-description { font-size: 12px; }.hero-stats { margin-top: 21px; }.stat-card { width: 104px; padding: 12px; }.stat-card strong { font-size: 22px; }.orbit-one { right: -100px; }.orbit-two { right: -280px; }.library-bar { flex-wrap: wrap; gap: 11px; padding: 14px; }.library-label { min-width: auto; width: calc(100% - 2px); display: flex; align-items: baseline; gap: 9px; }.filter-tabs { flex: 1; justify-content: space-between; }.filter-tab { padding: 8px 9px; }.search-box { width: 100%; margin: 0; }.search-box input { flex: 1; width: auto; }.search-results { left: 0; right: 0; width: auto; }.practice-card { min-height: auto; padding: 20px 18px 17px; }.topic-area { padding: 19px 0 20px; }.topic-area h3 { font-size: 23px; }.prompt-box { min-height: 118px; }.card-bottom { align-items: stretch; flex-direction: column; }.card-bottom .primary-button { width: 100%; }.p3-content { min-height: 320px; }.p3-question-panel { min-height: 220px; }.p3-bottom { align-items: stretch; }.p3-actions { width: 100%; justify-content: space-between; }.secondary-button { flex: 1; }.timer-panel { gap: 8px; padding: 11px; }.timer-main { gap: 9px; }.timer-phase-line { flex-wrap: wrap; row-gap: 5px; }.timer-plan { flex-basis: 100%; padding-left: 14px; }.timer-clock { font-size: 22px; }.timer-buttons { gap: 6px; }.practice-mark { align-items: flex-start; flex-direction: column; }.rating-actions { width: 100%; }.rating-button { flex: 1; }.history-panel { padding: 17px 14px 15px; }.history-heading { align-items: flex-start; flex-direction: column; gap: 7px; }.history-heading p { text-align: left; line-height: 1.5; }.history-summary { gap: 6px; }.history-stat { align-items: flex-start; flex-direction: column; gap: 3px; padding: 8px; }.history-stat span { margin-right: 0; font-size: 9px; }.history-stat strong { font-size: 17px; }.history-entry-side { align-items: flex-end; flex-direction: column; gap: 5px; }.history-entry { gap: 8px; }.page-footer { align-items: flex-start; flex-direction: column; gap: 9px; padding-top: 17px; }.page-footer p { text-align: left; line-height: 1.7; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
+
+  </style>
+
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="IELTS Speaking 随机练习首页">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="brand-copy"><strong>Speaking Lab</strong><small>IELTS PRACTICE</small></span>
+      </a>
+      <div class="topbar-note"><span class="online-dot"></span> 题库已就绪 · 本地练习</div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> PART 2 → PART 3 · 9–12 月题库</p>
+          <h1>随机抽一题，<br><em>把表达练顺。</em></h1>
+          <p class="hero-description">先抽一道人物、地点或经历题，再从它对应的 Part 3 题目里逐条抽问。关联不跑偏，练习更连贯。</p>
+        </div>
+        <div class="hero-stats" aria-label="题库统计">
+          <div class="stat-card"><strong id="stat-topics">—</strong><span>道 P2 题目</span></div>
+          <div class="stat-card"><strong id="stat-p3">—</strong><span>条关联 P3</span></div>
+        </div>
+        <span class="hero-orbit orbit-one" aria-hidden="true"></span>
+        <span class="hero-orbit orbit-two" aria-hidden="true"></span>
+      </section>
+
+      <section class="library-bar" aria-label="筛选题库">
+        <div class="library-label">
+          <span class="section-kicker">QUESTION BANK</span>
+          <strong>选择题库</strong>
+        </div>
+        <div class="filter-tabs" role="group" aria-label="题目分类">
+          <button class="filter-tab is-active" type="button" data-filter="all">全部 <span id="count-all">59</span></button>
+          <button class="filter-tab" type="button" data-filter="new">新题 <span id="count-new">34</span></button>
+          <button class="filter-tab" type="button" data-filter="retained">保留题 <span id="count-retained">25</span></button>
+        </div>
+        <label class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.2 4.2"></path></svg>
+          <input id="topic-search" type="search" placeholder="搜索 P2 主题" autocomplete="off">
+          <kbd>/</kbd>
+        </label>
+        <div class="search-results" id="search-results" role="region" aria-label="搜索匹配的题目" hidden>
+          <div class="search-results-head"><strong id="search-result-count">匹配题目</strong><span>点击题目直接开始练习</span></div>
+          <div class="search-results-list" id="search-result-list" role="listbox" aria-label="匹配的 P2 题目"></div>
+        </div>
+      </section>
+
+      <section class="practice-grid" aria-label="随机抽题练习">
+        <article class="practice-card p2-card">
+          <div class="card-topline">
+            <div class="part-heading"><span class="part-icon p2-icon">02</span><div><span class="section-kicker">LONG TURN</span><h2>Part 2</h2></div></div>
+            <span class="round-label" id="p2-round">等待抽题</span>
+          </div>
+          <div class="topic-area" aria-live="polite">
+            <div class="topic-meta"><span class="topic-badge" id="topic-category">准备开始</span><span class="topic-number" id="topic-number"></span></div>
+            <h3 id="topic-title">抽一题开始练习</h3>
+            <div class="prompt-box" id="p2-prompt"><p class="empty-copy">按下方按钮，从题库随机抽取一道 Part 2 口语题。</p></div>
+          </div>
+          <section class="timer-panel" id="timer-panel" data-phase="idle" aria-label="Part 2 练习计时器">
+            <div class="timer-main">
+              <div class="timer-phase-line"><span class="timer-indicator" aria-hidden="true"></span><strong id="timer-phase" aria-live="polite">准备阶段</strong><span class="timer-plan">准备 1 分钟 · 口述 2 分钟</span></div>
+              <div class="timer-scrubber-wrap" aria-label="可拖动调整练习进度">
+                <div class="timer-track" aria-hidden="true"><span id="timer-progress"></span></div>
+                <input class="timer-scrubber" id="timer-scrubber" type="range" min="0" max="180" step="1" value="0" aria-label="拖动调整准备和口述计时进度" title="拖动可直接跳转计时位置" disabled>
+              </div>
+              <div class="timer-scale" aria-hidden="true"><span>00:00</span><span>拖动 · 01:00</span><span>03:00</span></div>
+            </div>
+            <div class="timer-controls">
+              <time class="timer-clock" id="timer-clock" role="timer" aria-live="off" aria-label="倒计时">01:00</time>
+              <div class="timer-buttons">
+                <button class="timer-toggle" id="timer-toggle" type="button" disabled>开始计时</button>
+                <button class="timer-reset" id="timer-reset" type="button" disabled>重置</button>
+              </div>
+            </div>
+          </section>
+          <section class="practice-mark" aria-label="本次练习评价">
+            <div class="practice-mark-info">
+              <span class="practice-mark-label">本题练习</span>
+              <strong><span id="topic-practice-count">0</span> 次</strong>
+              <span class="rating-status" id="topic-rating-status">抽题后可标记</span>
+            </div>
+            <div class="rating-actions">
+              <button class="rating-button rating-good" id="rate-good" type="button" disabled>做得不错</button>
+              <button class="rating-button rating-practice" id="rate-practice" type="button" disabled>还要练习</button>
+            </div>
+          </section>
+          <div class="card-bottom">
+            <p class="helper-copy"><span class="helper-dot"></span> 抽题按轮次不重复，抽完后自动开始新一轮。</p>
+            <button class="primary-button" id="draw-p2" type="button" disabled>
+              <span>抽一题 P2</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10 5l5 5-5 5"></path></svg>
+            </button>
+          </div>
+        </article>
+
+        <article class="practice-card p3-card">
+          <div class="card-topline">
+            <div class="part-heading"><span class="part-icon p3-icon">03</span><div><span class="section-kicker">FOLLOW-UP</span><h2>Part 3</h2></div></div>
+            <span class="linked-label"><span class="link-symbol" aria-hidden="true">↳</span> 对应当前 P2</span>
+          </div>
+          <div class="p3-content" aria-live="polite">
+            <div class="p3-context"><span class="context-label">当前关联主题</span><strong id="p3-topic-ref">等待抽取 P2</strong></div>
+            <div class="p3-question-panel">
+              <div class="question-index" id="p3-index">QUESTION —</div>
+              <p class="p3-question" id="p3-question">抽出 Part 2 后，这里会逐条出现对应的 Part 3 问题。</p>
+              <div class="p3-progress-row"><span id="p3-count">0 / 0 条已抽</span><span id="p3-cycle">本轮进度</span></div>
+              <div class="progress-track"><span id="p3-progress"></span></div>
+            </div>
+          </div>
+          <div class="card-bottom p3-bottom">
+            <p class="helper-copy"><span class="helper-dot p3-dot"></span> 当前 P2 的问题抽完后，会开启新一轮。</p>
+            <div class="p3-actions">
+              <button class="text-button" id="reset-p3" type="button" disabled>重置进度</button>
+              <button class="secondary-button" id="draw-p3" type="button" disabled>
+                <span>抽一条 P3</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10 5l5 5-5 5"></path></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="history-panel" aria-labelledby="history-title">
+        <div class="history-heading">
+          <div><span class="section-kicker">YOUR PRACTICE</span><h2 id="history-title">练习记录</h2></div>
+          <p id="history-storage-note">抽取一道 P2 计一次；记录仅保存在此浏览器。</p>
+        </div>
+        <div class="history-summary" aria-label="练习统计">
+          <div class="history-stat"><span>累计练习</span><strong id="practice-total">0</strong><small>次</small></div>
+          <div class="history-stat good-stat"><span>做得不错</span><strong id="practice-good">0</strong><small>次</small></div>
+          <div class="history-stat practice-stat"><span>还要练习</span><strong id="practice-needs">0</strong><small>次</small></div>
+        </div>
+        <div class="history-list" id="history-list" role="list" aria-live="polite"></div>
+      </section>
+
+      <footer class="page-footer">
+        <div><span class="footer-mark">S</span><span>为口语练习而做</span></div>
+        <p>来源：用户提供的 2026 年 9–12 月雅思口语题库 PDF · 新题与保留题已去重</p>
+      </footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>window.IELTS_QUESTION_BANK = [{"id":"new-01","category":"new","number":1,"title":"对结果开心的重要决定","prompt":"Describe a time you made an important decision and were happy with the result You should say: What the decision was Why you made the decision How easy it was for you to make the decision And explain why you were happy with the result","part3":["Which is better, to make a decision quickly or slowly?","Do you think most people's decisions are made in their 20s?","What if people in a group have different opinions on a decision?","What little decisions do people make every day ?","Do you think it is a good idea to make a small decision every day?","How can we tell the difference between an important and an easy decision?"]},{"id":"new-02","category":"new","number":2,"title":"做困难事情并成功的人","prompt":"Describe a person you know who did something difficult and was successful You should say: Who this person is What difficult thing this person did Why this person was successful And explain how you feel about this person","part3":["Does money equal success?","How can companies help protect the environment?","Is it difficult to do business in today's world?","Other than making money, what is more important for a company?","Is it easy to start up a company?","In which sectors are companies more likely to succeed in China?"]},{"id":"new-03","category":"new","number":3,"title":"快乐人士","prompt":"Describe a happy person you know You should say: Who this person is What he or she is like How he or she shows happiness And explain why you think he or she is a happy person","part3":["When do you think people are happiest?","How can the arts spread positive emotions in society ?","Do you think teachers are able to spot the unhappy children?","Should teachers know what children are doing all the time?","What would make a student happy at school?","Do you think doing a job that you like is more important than other things?"]},{"id":"new-04","category":"new","number":4,"title":"采访名人","prompt":"Describe a time when you interviewed a famous person You should say: Who the famous person was When and where you interviewed this person What you talked about during the interview And explain how you feel about the experience","part3":["What kinds of people are frequently interviewed?","What kinds of things do famous people often say in an interview?","What can we do to get a job interview?","What should people do to prepare for a job interview?","Why do we need to attend interviews when apply ing for jobs?","What should people wear to a job interview?"]},{"id":"new-05","category":"new","number":5,"title":"有条理的人","prompt":"Describe a person you know who is very organized You should say: Who this person is What this person usually does to stay organized In what situations you have noticed this quality And explain why you think being organized is important to him/her","part3":["Do you think it is important for managers to be well organized?","Should parents teach their children to be organized?","What can people do to become more organized?","Are organized people more likely to be successful at work or in their studies?","Do you think children should learn to be organized from a young age?","Why is it important for people to be organized?"]},{"id":"new-06","category":"new","number":6,"title":"嘈杂地","prompt":"Describe a noisy place you have been to You should say: Where it is When you went there What you did there And explain why you feel it’s a noisy place","part3":["How can people consider others' feelings when chatting in public?","How would people usually respond to noises in your country ?","Which area is exposed to noise more, the city or the countryside?","What kinds of noises are there in our life?","Should children not be allowed to make noise under any circumstances?","Do you think it is good for children to make noise?"]},{"id":"new-07","category":"new","number":7,"title":"喜欢的城市自然之地","prompt":"Describe a natural place in your city that you enjoy visiting You should say: Where it is What it is like How often you go there Who you often go there with And explain why you enjoy visiting there","part3":["Do you think staying in a natural place would help change people’s mood?","Do you think there should be many natural places in cities?","Which is more important, protecting the environment or developing the economy?","What kind of people do you think enjoy being in nature?","Do you think people should spend more time in nature?","What can governments do to encourage people to spend more time in nature?"]},{"id":"new-08","category":"new","number":8,"title":"攒钱买想要物品","prompt":"Describe a time when you saved money to buy something you wanted You should say: What you wanted to buy Why you wanted to buy it How you saved money for it And explain how you felt after buying it","part3":["What kind of things do people usually save money for?","Is it easier to spend money or save money?","Do you think it is easier to teach teenagers how to manage money when they are around 16 or 17 years old?","Should parents teach their children to spend money freely or to save money ?","Should schools teach children how to manage money from a young age?","Should people spend time on charity,or just money?"]},{"id":"new-09","category":"new","number":9,"title":"小时候学到的新技能","prompt":"Describe a new skill you learned when you were a child You should say: What the skill was Who taught you this skill How you learned it And explain how you felt about learning the skill","part3":["Is it important for everyone to have a specialized skill?","Can a child learn skills from another child?","Do you think it is easier for children to learn new skills than for adults?","What are the differences between the way adults learn and the way children learn?","What are the differences between learning in a group and learning by yourself?","What skills should children learn before they go to school?"]},{"id":"new-10","category":"new","number":10,"title":"喜欢拍照的人","prompt":"Describe a person you know who really likes taking photos You should say: Who the person is When and how you got to know him/her Where he or she takes photos And explain how you feel about him/her","part3":["Some people don't mind others walking into their shot when they 're taking photos.What do you think?","Why do tourists like taking photos while they are travelling?","Do you think it’s ok to take photos everywhere?","What kind of photos do people often take?","Why are some people keen on taking photos?","What are the downsides of constantly taking photos while traveling?"]},{"id":"new-11","category":"new","number":11,"title":"尊敬的比你年长的人","prompt":"Describe someone who is older than you that you admire You should say: Who this person is How you knew this person What kinds of things you like to do together And explain how you feel about this perso","part3":["What do old people usually do in their daily life?","Why is there a generation gap between the young and the old?","Has old people's life quality improved when compared to the past?","What can young and old people learn from each other?"]},{"id":"new-12","category":"new","number":12,"title":"听不感兴趣的话","prompt":"Describe a time when someone talked about something you were not interested in but you kept listening You should say: Who the person was What he or she talked about Why you kept listening And explain how you felt about the experience","part3":["How can we tell if a listener is listening carefully?","What would happen if the listener didn’t listen carefully?","What kind of topics do young people like to talk about today?","How can a teacher tell if students are listening in class?","What do you think about talking with people who have different opinions?","Do most young people in your country like to talk with elderly people?"]},{"id":"new-13","category":"new","number":13,"title":"好的购物服务","prompt":"Describe a time when you received good service in a shop/store You should say: Where the shop is When you went to the shop What service you received from the staff And explain how you felt about the service","part3":["Can consumption drive economic growth?","What are the advantages and disadvantages of shopping online?","What are the differences between online shopping and in-store shopping?","Why do some people not like shopping in small shops?","What are the advantages and disadvantages of shopping in small shops?","Why are shopping malls so popular in China?"]},{"id":"new-14","category":"new","number":14,"title":"擅长做手工的人","prompt":"Describe a person who is good at making things by hand You should say: Who this person is What he or she makes What materials or technologies he or she uses And why you think this person is good at making things by hand","part3":["Does art, like music or theater, have an impact on society?","Is it good to have creative people in a team?","What impact can artistic buildings have on society?","Do children these days still like doing arts and crafts?","Why do some children enjoy making things by hand?","Do you think art classes are important for children?"]},{"id":"new-15","category":"new","number":15,"title":"和朋友度过的愉快夜晚","prompt":"Describe an enjoyable evening you had with your friends You should say: When and where it was What you did Who you spent the evening with And explain why it was enjoyable","part3":["How do people get along in a big family?","What can we do to bring family members closer together?","What are the differences between young people's leisure time activities and those of old people?","Do young people prefer spending time with family or with friends?","Do older people prefer spending time with family or with friends?","Why do people need friends?"]},{"id":"new-16","category":"new","number":16,"title":"浪费时间的活动","prompt":"Describe an activity you do regularly that you think is a waste of time You should say: What it is When you usually do it Why you do it And explain why you think it is a waste of time","part3":["Why do some people refuse to abide by rules?","What kinds of things make people feel pressured?","Will you continue doing something when you are aware that it’s a waste of time?","How do you balance life and work?"]},{"id":"new-17","category":"new","number":17,"title":"拥挤地方","prompt":"Describe a crowded place you went to You should say: Where it was When you went there Who you went there with What you did there And how you felt about it","part3":["Do you think it is a good trend to have more big cities?","Do you think there are some people who enjoy crowded places?","Why do people go to crowded places?","Will people use bikes more or less in cities in the future?","Will there be more or less green space in cities in the future?","Which cities are overcrowded in your country?"]},{"id":"new-18","category":"new","number":18,"title":"学习并喜欢历史的人","prompt":"Describe a person who learns history and loves history You should say: Who this person is How he or she learns history Why he or she loves history And explain how you feel about him/her","part3":["Besides big historical events, what else is important when learning history?","Do you think people should learn ancient history before learning modern history?","Is it important to learn how people in the past lived their lives?","How do children learn history before they attend school?","At what age do you think people should begin to learn history?","Do you think children should begin learning history from an early age?"]},{"id":"new-19","category":"new","number":19,"title":"教你新技能的人","prompt":"Describe a person who taught you a new skill You should say: Who this person was What the skill was How you learned it And explain how you felt about this person","part3":["Why is self-discipline important when learning a new skill?","What are the differences between learning from a teacher and learning by oneself?","How do adults learn a new skill?","How can parents and teachers teach children new skills?","Where can children learn new skills?","Why should children learn new skills?"]},{"id":"new-20","category":"new","number":20,"title":"最不喜欢的电影","prompt":"Describe your least favourite movie You should say: When you watched it Where you watched it What it was about And explain why it’s your least favourite movie","part3":["Can movies help people better understand the cultural background of a country?","Are movies more likely to help people become more creative than books?","What are the differences between watching movies at home and in a cinema?","What kinds of movies are the most popular in China?","Should documentary films be completely truthful?","Do people's movie preferences change as they get older?"]},{"id":"new-21","category":"new","number":21,"title":"不喜欢的短途旅行","prompt":"Describe a short trip you often take but do not like You should say: Where you go When you go there Why you go there And explain why you do not like the trip","part3":["What problems does it cause for transportation when everyone commutes at the same time?","What are the benefits of travelling abroad?","Which is better for knowing more about a country ,travelling or reading books about it?","How much time do you think people should spend on a trip abroad?","Who prefers travelling abroad?","The young or the old?","Do Chinese people like travelling abroad?"]},{"id":"new-22","category":"new","number":22,"title":"受欢迎的人","prompt":"Describe a popular person You should say: Who this person is What kind of person he or she is When you see him/her normally And explain why you think this person is popular","part3":["Why do people want to be popular?","Is it easier to become popular nowadays?","What are the qualities of being a good teacher?","Do you think good teachers are always popular among students?","Is it important for a teacher to be popular?","Why are some students popular in school?"]},{"id":"new-23","category":"new","number":23,"title":"钦佩的运动员","prompt":"Describe a successful sportsperson you admire You should say: Who he or she is What you know about him/her What he or she is like in real life What achievement he or she has made","part3":["Why are there so few top athletes?","What is the most popular sport in your country?","Is it easy to identify children’s talents?","Is talent important in sports?","What qualities should an athlete have?","Should students have physical education and do sports at school?"]},{"id":"new-24","category":"new","number":24,"title":"喜欢的公共建筑","prompt":"Describe a public building you enjoy visiting (e.g. a library, a shopping mall, etc.) You should say: Where it is How you knew it What it looks like And explain why you enjoy visiting it","part3":["Is it better to live in an apartment than in a house?","Why do people visit historic buildings?","Should modern buildings replace traditional buildings?","Is it important to protect historic buildings?","Why?","Why is it hard to protect historic buildings?","Why do some people prefer to live in the countryside?"]},{"id":"new-25","category":"new","number":25,"title":"印象深刻的聚会","prompt":"Describe a party for a special event that impressed you a lot You should say: When and where it was held What the party was held for How many people attended it And explain why it impressed you a lot","part3":["What special events are celebrated in your country?","When do people like to hold a party?","Do you think people nowaday s prefer attending big parties or small gatherings with close friends?Why?","Are there any differences between how young people and older people celebrate events with parties?","What special events are celebrated in your country?","Do you think it's a waste of money for governments to celebrate national events?","What festivals are the most important for people in your country?"]},{"id":"new-26","category":"new","number":26,"title":"有健康习惯和作息的人","prompt":"Describe a person you know who has healthy habits and a healthy daily routine You should say: Who this person is How you got to know each other What he or she does to keep this lifestyle And explain how you feel about him/her","part3":["Which group pays more attention to health, young people or old people?","What makes people stressed?","What effect does stress have on health?","How can people relieve stress in daily life?","Do you think it is important to live in a community where people have healthy lifestyles?","Does the government play an important role in promoting healthy lifestyles in a community?"]},{"id":"new-27","category":"new","number":27,"title":"读起来开心的书","prompt":"Describe a book you read that made you happy You should say: What kind of book it was What it was about Why you read it And explain why it made you happy","part3":["Are success books useful to everyone?","Do you think people should read the original book before watching the movie?","What kinds of books are popular in China?","Do you think people today read less than before?","Why ?","Why do some people prefer watching movies to reading books?","How can parents help children develop a love of reading?"]},{"id":"new-28","category":"new","number":28,"title":"帮助他人","prompt":"Describe a time when you helped someone You should say：Where you helped him/her Why you helped How you helped And explain how you felt about it","part3":["Should children be taught to be kind to others?","Should people be very kind when they help others?","Can kids provide any help to parents?","Should parents give children advice?","Why?","What kind of advice should parents give to their children?","Should parents help their kids with their homework?"]},{"id":"new-29","category":"new","number":29,"title":"公共场所丢物品","prompt":"Describe an occasion that you lost something in public You should say: What you lost When and where you lost it What you did to find it And explain how you felt about it","part3":["What do people often feel after losing things?","What can we do to reduce the possibility of losing things?","What kinds of people may lose things often?","Is it effective to offer rewards to find lost things?","What will people do when losing things?","What kinds of things do people usually lose?"]},{"id":"new-30","category":"new","number":30,"title":"想再去一次的城市","prompt":"Describe a city that you have been to and would like to visit again You should say: When you visited it What you did there What it was like And explain why you would like to visit it again","part3":["What should the government do to improve citizens' safety?","Are there any changes in your city?","Do you think people in the countryside are friendlier than people in the city?","Do you think it is possible that all of the population move to cities?","Some people say large cities are suitable for old people. What do you think?","What's the difference between the city and the country side?"]},{"id":"new-31","category":"new","number":31,"title":"节约时间的方法/改变","prompt":"Describe a way/change that helps you save a lot of time You should say: What it is How you implement it How difficult it is And explain how you feel about the way/change","part3":["What can people do to save time?","Does technology help people save time?","How and why ?","Do you think parents should be responsible for teaching children to save time?","Do people who can manage time well become successful more easily ?","Is it necessary for children to learn time management?","What can schools do to help students learn time management?"]},{"id":"new-32","category":"new","number":32,"title":"一见且想继续了解的人","prompt":"Describe a person you only met once recently and want to know more about You should say: Who he or she is When you met him/her Why you want to know more about him/her And explain how you feel about him/her","part3":["What should we not talk about when we meet a person for the first time?","What can we do to leave a good impression on people we meet for the first time?","What qualities make true friends?","Is it important to have the same hobbies and interests when making friends?","On what occasions do people like to make friends?","How do people make friends in China?"]},{"id":"new-33","category":"new","number":33,"title":"印象深刻的课程","prompt":"Describe a course that impressed you a lot You should say: What the course was about Where you took the course What you did during the course And explain why it impressed you a lot","part3":["What can we learn from history?","What do people need to remember in their daily lives?","Can technology help people remember things better?","How?","Which can help people remember things better, words or photos?","Do people like things of memorial significance?","Why do some people have a better memory than others?"]},{"id":"new-34","category":"new","number":34,"title":"送朋友的礼物","prompt":"Describe a gift you would like to buy for your friend You should say: How you knew your friend How long you have known him/her How you would choose a gift for him/her And explain why you would choose that gift for him/her","part3":["Are there any unlucky things that people should not buy as gifts in your country?","Which do people give on traditional festivals, red envelopes or other kinds of gifts?","Will people feel happy when receiving an expensive gift?","Is it hard to choose a gift?","What do people usually consider when buying gifts?","When do people normally send gifts to other?"]},{"id":"retained-01","category":"retained","number":1,"title":"发小","prompt":"Describe a friend from your childhood You should say: Who he or she is Where you met each other What you often did together And explain what made you like him/her","part3":["What do you think of online social media?","Do you still keep in touch with your friends from childhood?","Why or why not?","How important is childhood friendship to children?","What do you think of communicating via social media?","Do you use a lot of emojis online?","Do you think online communication through social media will replace face-to\u0002 face communication?"]},{"id":"retained-02","category":"retained","number":2,"title":"想从事医疗行业的人","prompt":"Describe a person you know who would like to choose a career in the medical field (e.g. a doctor, a nurse) You should say: When you knew him/her When he or she started to think about that What he or she would like to do And explain why he or she would like to choose this career","part3":["Do you think learning biology is interesting for children?","Do you think being a doctor is easy or difficult?","Why do some children want to become doctors?","Do you think governments should put a large amount of money into medical research?","Why is some doctors’pay high and others’low?","Do you think doctors should be paid more?"]},{"id":"retained-03","category":"retained","number":3,"title":"去过的无聊地方","prompt":"Describe a boring place You should say: Where it is Who you went there with What you did there And explain why you think it is a boring place","part3":["Why are some teachers' classes boring?","Are there any solutions?","What can people do when they feel bored?","Why aren't young people willing to listen to the experiences of older people?","Why do most children think education is boring?"]},{"id":"retained-04","category":"retained","number":4,"title":"有趣视频","prompt":"Describe an interesting video You should say: When and where you watched it What it is about Why you watched it And explain how you feel about it","part3":["Are there any differences between the videos that young people and old people like to watch?","What skills can people learn from watching videos?","Which is more helpful, watching videos or reading books?","What kind of videos do people in your country like to watch?"]},{"id":"retained-05","category":"retained","number":5,"title":"早起经历","prompt":"Describe a time when you got up early You should say: When it was What you did Why you got up early And how you felt about it","part3":["ls it good to arrive early in any situation?","Why do some people like to stay up late?","What kinds of occasions need people to arrive early?","Why do people get up early ?","Do you know anyone who likes to get up early?"]},{"id":"retained-06","category":"retained","number":6,"title":"喜欢在家/花园种菜的人","prompt":"Describe a person who loves to grow vegetables at home or in the garden You should say: Who this person is What vegetables he or she grows How he or she grows the vegetables And explain why he or she loves growing vegetables","part3":["Do many people grow vegetables or flowers at home in your country?","What are the advantages of growing vegetables or flowers at home?","Is it easy to grow plants at home?","Why do some people like to grow plants?","Why do some people prefer to grow their own fruits and vegetables instead of buying them from the market?","Do you think students should learn to grow plant?"]},{"id":"retained-07","category":"retained","number":7,"title":"喜欢或不喜欢的高建筑","prompt":"Describe a tall building you like or dislike You should say: What it is used for Where it is What it looks like And explain why you like/dislike it Where it is What it looks like And explain why you like/dislike it","part3":["What are the differences between those tall buildings in your country?","Are there many tall buildings in your country?","Why are different places laid out and designed differently?","What are the advantages of living in tall buildings?","Why do some people like to remodel and decorate their homes themselves?","What kind of interior design style do most people like?"]},{"id":"retained-08","category":"retained","number":8,"title":"想颁布的新法律","prompt":"Describe a new law you would like to introduce in your country You should say: What law it is What changes this law brings Whether this new law will be popular How you came up with the new law And explain how you feel about this new law","part3":["How can parents teach children to obey rules?","What are the benefits for people to obey rules?","Do you think children can learn about the law outside of school?","What kinds of behavior are considered as good behavior?","Do people in your country usually obey the law?","What rules should students follow at school?"]},{"id":"retained-09","category":"retained","number":9,"title":"拥有成功商业的人","prompt":"Describe a person you know who has a successful business You should say: Who this person is How you got to know him/he Why and how he or she started the business What business he or she does And explain why you think the business is successful","part3":["Why do some people start their own business?","Should governments provide financial support to start-ups?","Do most people prefer shopping at big stores or small stores?","What makes a business successful?","What makes a business fail?","Is it easy to set up a new business in your country?"]},{"id":"retained-10","category":"retained","number":10,"title":"近期改变的计划","prompt":"Describe a plan that you had to change recently You should say: When this happened What made you change the plan What the new plan was And how you felt about the change","part3":["Do people often change their plans?","Would you tell others if you change your plan?","Why do you think parents still make plans for their children nowadays?","How does technology help people make plans?"]},{"id":"retained-11","category":"retained","number":11,"title":"在团队中工作","prompt":"Describe a time when you worked in a group You should say: What you did Who you worked with What problems you faced And explain why you worked in the group","part3":["Why do some people prefer to work by themselves?","What should a leader do to make team members want to follow him or her?","Should students learn to do group work?","What group tasks are there in schools?"]},{"id":"retained-12","category":"retained","number":12,"title":"重要决定","prompt":"Describe an important decision that you made You should say: What the decision was How you made your decision What the results of the decision were And explain why it was important","part3":["Do you think children sometimes have to make important decisions?","What important decisions do teenagers need to make after graduation?","Who can children turn to for help when making a decision?","Do you think advertisements can influence our decisions when shopping?","Do you think the influence of advertising is good?","How do people usually make important decisions?"]},{"id":"retained-13","category":"retained","number":13,"title":"喜欢现场体育赛事","prompt":"Describe a live sports event you watched and liked You should say: What it was When and where you watched it Who you watched it with And explain why you liked it","part3":["Why do some people like to watch sports events?","Where do people normally watch sports events?","What are the advantages of watching sports events online?","What sports matches are suitable for children to attend?"]},{"id":"retained-14","category":"retained","number":14,"title":"特别场合的食物","prompt":"Describe a food that people eat on special occasions/events 14 You should say: What it is What the special event/occasion is How it is cooked/made And explain why people eat it on that special occasion/event","part3":["Why are there special foods on special occasions or events?","What are the differences between everyday food and festival food?","Are there any differences between the food people eat today and the food people ate in the past?","Do people today prefer eating at home or in a restaurant?"]},{"id":"retained-15","category":"retained","number":15,"title":"擅长学习和说语言的人","prompt":"Describe a person who is good at learning and speaking new languages You should say: How you got to know him/her How he or she learns a new language What languages he or she can speak And explain how you feel about him/her","part3":["Are there many people who can speak foreign languages in your country?","Does speaking other languages help at work?","Do people learn any languages other than English?","Why is it easier for children to learn new things than for adults?","How do people learn new things?"]},{"id":"retained-16","category":"retained","number":16,"title":"遇到的科技问题","prompt":"Describe a challenging technological problem you faced You should say: What the problem was When and where you faced it How challenging it was And explain how you solved it","part3":["What are the advantages and disadvantages of AI?","Do you think people today should learn about AI technology?","Should children learn to use AI?","How can AI help in our lives?","Do you think students are overly reliant on AI?","How can AI help in our lives?","What can teachers do to stop students relying too much on AI?"]},{"id":"retained-17","category":"retained","number":17,"title":"名人出演的广告","prompt":"Describe an advertisement with a famous person in it You should say: Who the person is Where you can see it What the advertisement is about And explain how you feel about the advertisement","part3":["What are the advantages and disadvantages of advertisements?","Why are many advertisements endorsed by celebrities?","How useful are they ?","What is the most important factor in an advertisement?","Why are some advertisements boring?","Is advertising important for a company?","Why?","Which is more effective, online advertising or offline advertising?"]},{"id":"retained-18","category":"retained","number":18,"title":"推荐旅行过的地方","prompt":"Describe a place you have travelled to that you would like to recommend to others You should say: What it is Where it is What you saw and did there And explain why you would like to recommend it to others","part3":["Where do people in your country often go for holidays?","Where do young people in your country often go for holidays?","What is the ideal length for a holiday?","How do people usually plan holiday s?","Is it important to plan a holiday ahead?","Why do many countries try to attract people to visit?","How do people decide when to travel?"]},{"id":"retained-19","category":"retained","number":19,"title":"喜欢拜访但不想住的家","prompt":"Describe a home that you like to visit but do not want to live in You should say: Where it is What it is like Why you like to visit it And explain why you would not like to live there","part3":["Do Chinese people like to visit others’ homes?","What do Chinese people do when they visit others?","What kind of place do people in your country like to live in?","What's the difference between homes in cities and those in the countryside?","What kind of gifts do people usually bring when they visit others?","How often do you visit your relatives or friends?"]},{"id":"retained-20","category":"retained","number":20,"title":"包含动物的故事或书","prompt":"Describe a story/book with animals in it You should say: What animals are in it What the story/book is about Why you read the story/book And explain what you think of this story/book 19","part3":["Should schools teach children about animals?","Some people think pets should not be kept in cities. What do you think?","Many people regard pets as members of their family. What do you think?","Do many people keep pets in your country?","What are the advantages of keeping a pet?","Why do people always tell children stories with animals?"]},{"id":"retained-21","category":"retained","number":21,"title":"保护环境的法律","prompt":"Describe a law on environmental protection You should say: What it is How you first learned about it Who benefits from it And explain how you feel about this law","part3":["What kinds of rules do schools in China have?","Do you think school rules are important?","Are children unhappy with the school rules?","What are the rules people should obey at work?","What is the purpose of punishment?"]},{"id":"retained-22","category":"retained","number":22,"title":"花很久时间回复信息","prompt":"Describe a time when you received a message or email and it took you a long time to reply You should say: Who this person was What the message/email was about Why you spent a lot of time replying And explain how you felt about the experience","part3":["When do people spend a long time responding to others ’messages?","In what situations do people not respond to messages right away?","What would you do if you haven’t received a reply after sending out a message?","Why do some people prefer sending a message instead of making a call?","How do you show your respect in your messages?","Why do some people feel angry when others don’t reply to their message?"]},{"id":"retained-23","category":"retained","number":23,"title":"改变重要想法","prompt":"Describe a time when you changed an important opinion of yours You should say: When you changed your opinion What the original opinion was Why you changed it And explain how you felt about the experience","part3":["When do most children begin to have their own opinions?","Whose opinions are more important to children, their parents' or teachers'?","Do children communicate more with teachers or with parents?","Who do young people like to share opinions with?"]},{"id":"retained-24","category":"retained","number":24,"title":"长久目标/抱负","prompt":"Describe a long-term goal/ambition you would like to achieve You should say: How long you have had this goal/ambition What it is How you will achieve it And explain why you set it","part3":["What goals should a society have?","Do people need to have goals?","What goals do people at your age have?","Is it necessary to give advice to children?","What goals do young people usually have?","What should people do to achieve their goals?"]},{"id":"retained-25","category":"retained","number":25,"title":"当地新闻","prompt":"Describe a piece of local news that people are interested in You should say: What it was about Where you saw/heard it Who was involved And explain why people were interested in it","part3":["Do people read the newspaper where you live?","Do people prefer local or international news?","Do you think it's important to have a national identity?","How can people develop their national identity?"]}];</script>
+  <script>
+const HISTORY_STORAGE_KEY = 'ielts-speaking-practice-log-v1';
+const EMPTY_PRACTICE_HISTORY = () => ({ totalSessions: 0, goodCount: 0, needsPracticeCount: 0, topics: {}, recent: [] });
+
+const state = {
+  bank: [],
+  filter: 'all',
+  search: '',
+  topic: null,
+  p2Bag: [],
+  p2RoundTotal: 0,
+  poolChanged: false,
+  p3Bag: [],
+  seenP3: new Set(),
+  activeP3: null,
+  lastP3: null,
+  toastTimer: null,
+  timerPhase: 'idle',
+  timerRemaining: 60,
+  timerDeadline: null,
+  timerInterval: null,
+  timerRunning: false,
+  practiceHistory: EMPTY_PRACTICE_HISTORY(),
+  currentSessionId: null,
+  storageAvailable: true,
+  storageWarningShown: false,
+};
+
+const $ = (selector) => document.querySelector(selector);
+const els = {
+  statTopics: $('#stat-topics'),
+  statP3: $('#stat-p3'),
+  countAll: $('#count-all'),
+  countNew: $('#count-new'),
+  countRetained: $('#count-retained'),
+  search: $('#topic-search'),
+  searchResults: $('#search-results'),
+  searchResultCount: $('#search-result-count'),
+  searchResultList: $('#search-result-list'),
+  topicCategory: $('#topic-category'),
+  topicNumber: $('#topic-number'),
+  topicTitle: $('#topic-title'),
+  prompt: $('#p2-prompt'),
+  p2Round: $('#p2-round'),
+  p3Topic: $('#p3-topic-ref'),
+  p3Index: $('#p3-index'),
+  p3Question: $('#p3-question'),
+  p3Count: $('#p3-count'),
+  p3Progress: $('#p3-progress'),
+  drawP2: $('#draw-p2'),
+  drawP3: $('#draw-p3'),
+  resetP3: $('#reset-p3'),
+  toast: $('#toast'),
+  timerPanel: $('#timer-panel'),
+  timerPhase: $('#timer-phase'),
+  timerClock: $('#timer-clock'),
+  timerProgress: $('#timer-progress'),
+  timerScrubber: $('#timer-scrubber'),
+  timerToggle: $('#timer-toggle'),
+  timerReset: $('#timer-reset'),
+  topicPracticeCount: $('#topic-practice-count'),
+  topicRatingStatus: $('#topic-rating-status'),
+  rateGood: $('#rate-good'),
+  ratePractice: $('#rate-practice'),
+  historyStorageNote: $('#history-storage-note'),
+  practiceTotal: $('#practice-total'),
+  practiceGood: $('#practice-good'),
+  practiceNeeds: $('#practice-needs'),
+  historyList: $('#history-list'),
+};
+
+function shuffle(values) {
+  const result = [...values];
+  for (let i = result.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [result[i], result[j]] = [result[j], result[i]];
+  }
+  return result;
+}
+
+function filteredTopics() {
+  const query = state.search.trim().toLocaleLowerCase();
+  return state.bank.filter((topic) => {
+    const matchesFilter = state.filter === 'all' || topic.category === state.filter;
+    const haystack = `${topic.title} ${topic.prompt}`.toLocaleLowerCase();
+    return matchesFilter && (!query || haystack.includes(query));
+  });
+}
+
+function showToast(message) {
+  window.clearTimeout(state.toastTimer);
+  els.toast.textContent = message;
+  els.toast.classList.add('is-visible');
+  state.toastTimer = window.setTimeout(() => els.toast.classList.remove('is-visible'), 2300);
+}
+
+function updateStorageNote() {
+  els.historyStorageNote.textContent = state.storageAvailable
+    ? '抽取一道 P2 计一次；记录仅保存在此浏览器，不会上传。'
+    : '浏览器限制了本地存储，记录可能无法在下次打开时保留。';
+}
+
+function loadPracticeHistory() {
+  try {
+    const saved = window.localStorage.getItem(HISTORY_STORAGE_KEY);
+    if (saved) {
+      const parsed = JSON.parse(saved);
+      if (parsed && typeof parsed === 'object') {
+        state.practiceHistory = {
+          totalSessions: Math.max(0, Number(parsed.totalSessions) || 0),
+          goodCount: Math.max(0, Number(parsed.goodCount) || 0),
+          needsPracticeCount: Math.max(0, Number(parsed.needsPracticeCount) || 0),
+          topics: parsed.topics && typeof parsed.topics === 'object' ? parsed.topics : {},
+          recent: Array.isArray(parsed.recent) ? parsed.recent.slice(0, 100) : [],
+        };
+      }
+    }
+    state.storageAvailable = true;
+  } catch {
+    state.storageAvailable = false;
+  }
+  updateStorageNote();
+  renderPracticeHistory();
+}
+
+function savePracticeHistory() {
+  try {
+    window.localStorage.setItem(HISTORY_STORAGE_KEY, JSON.stringify(state.practiceHistory));
+    state.storageAvailable = true;
+  } catch {
+    state.storageAvailable = false;
+    if (!state.storageWarningShown) {
+      state.storageWarningShown = true;
+      showToast('浏览器未能保存本地记录，请检查隐私或存储设置。');
+    }
+  }
+  updateStorageNote();
+}
+
+function topicPracticeStats(topicId) {
+  return state.practiceHistory.topics[topicId] || { attempts: 0, good: 0, needsPractice: 0, lastRating: null, lastPracticed: null };
+}
+
+function renderCurrentPractice() {
+  if (!state.topic) {
+    els.topicPracticeCount.textContent = '0';
+    els.topicRatingStatus.textContent = '抽题后可标记';
+    els.rateGood.disabled = true;
+    els.ratePractice.disabled = true;
+    els.rateGood.classList.remove('is-selected');
+    els.ratePractice.classList.remove('is-selected');
+    return;
+  }
+
+  const stats = topicPracticeStats(state.topic.id);
+  const session = state.practiceHistory.recent.find((item) => item.id === state.currentSessionId);
+  const rating = session ? session.rating : null;
+  els.topicPracticeCount.textContent = String(stats.attempts || 0);
+  els.topicRatingStatus.textContent = rating === 'good' ? '本次：做得不错' : rating === 'practice' ? '本次：还要练习' : '本次待评价';
+  els.rateGood.disabled = !session;
+  els.ratePractice.disabled = !session;
+  els.rateGood.classList.toggle('is-selected', rating === 'good');
+  els.ratePractice.classList.toggle('is-selected', rating === 'practice');
+}
+
+function renderPracticeHistory() {
+  const history = state.practiceHistory;
+  els.practiceTotal.textContent = String(history.totalSessions);
+  els.practiceGood.textContent = String(history.goodCount);
+  els.practiceNeeds.textContent = String(history.needsPracticeCount);
+  els.historyList.replaceChildren();
+  if (!history.recent.length) {
+    const empty = document.createElement('p');
+    empty.className = 'history-empty';
+    empty.textContent = '还没有练习记录。抽取一道 P2 开始练习，次数和评价会保存在这里。';
+    els.historyList.append(empty);
+    return;
+  }
+
+  history.recent.slice(0, 8).forEach((session) => {
+    const row = document.createElement('div');
+    row.className = 'history-entry';
+    row.setAttribute('role', 'listitem');
+    const main = document.createElement('div');
+    main.className = 'history-entry-main';
+    const title = document.createElement('strong');
+    title.textContent = session.topicTitle || 'P2 练习';
+    const time = document.createElement('time');
+    time.dateTime = session.at;
+    const date = new Date(session.at);
+    time.textContent = Number.isNaN(date.getTime()) ? '' : date.toLocaleString('zh-CN', { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' });
+    main.append(title, time);
+
+    const side = document.createElement('div');
+    side.className = 'history-entry-side';
+    const stats = topicPracticeStats(session.topicId);
+    const count = document.createElement('span');
+    count.className = 'history-entry-count';
+    count.textContent = `本题第 ${session.attemptNumber || stats.attempts || 1} 次`;
+    const badge = document.createElement('span');
+    const ratingClass = session.rating === 'good' ? ' is-good' : session.rating === 'practice' ? ' is-practice' : '';
+    badge.className = `history-badge${ratingClass}`;
+    badge.textContent = session.rating === 'good' ? '做得不错' : session.rating === 'practice' ? '还要练习' : '未评价';
+    side.append(count, badge);
+    row.append(main, side);
+    els.historyList.append(row);
+  });
+}
+
+function startPracticeSession(topic) {
+  const history = state.practiceHistory;
+  const stats = history.topics[topic.id] || { attempts: 0, good: 0, needsPractice: 0, lastRating: null, lastPracticed: null };
+  const session = {
+    id: `${Date.now()}-${Math.random().toString(36).slice(2, 9)}`,
+    topicId: topic.id,
+    topicTitle: topic.title,
+    at: new Date().toISOString(),
+    attemptNumber: stats.attempts + 1,
+    rating: null,
+  };
+  stats.attempts += 1;
+  stats.lastRating = null;
+  stats.lastPracticed = session.at;
+  history.topics[topic.id] = stats;
+  history.totalSessions += 1;
+  history.recent.unshift(session);
+  history.recent = history.recent.slice(0, 100);
+  state.currentSessionId = session.id;
+  savePracticeHistory();
+  renderPracticeHistory();
+  renderCurrentPractice();
+}
+
+function setPracticeRating(rating) {
+  const session = state.practiceHistory.recent.find((item) => item.id === state.currentSessionId);
+  if (!session || !state.topic) return;
+  if (session.rating === rating) return;
+
+  const stats = topicPracticeStats(session.topicId);
+  if (session.rating === 'good') {
+    stats.good = Math.max(0, (stats.good || 0) - 1);
+    state.practiceHistory.goodCount = Math.max(0, state.practiceHistory.goodCount - 1);
+  } else if (session.rating === 'practice') {
+    stats.needsPractice = Math.max(0, (stats.needsPractice || 0) - 1);
+    state.practiceHistory.needsPracticeCount = Math.max(0, state.practiceHistory.needsPracticeCount - 1);
+  }
+
+  session.rating = rating;
+  stats.lastRating = rating;
+  if (rating === 'good') {
+    stats.good = (stats.good || 0) + 1;
+    state.practiceHistory.goodCount += 1;
+  } else {
+    stats.needsPractice = (stats.needsPractice || 0) + 1;
+    state.practiceHistory.needsPracticeCount += 1;
+  }
+  state.practiceHistory.topics[session.topicId] = stats;
+  savePracticeHistory();
+  renderCurrentPractice();
+  renderPracticeHistory();
+}
+
+function renderSearchResults() {
+  const query = state.search.trim();
+  els.searchResultList.replaceChildren();
+  if (!query) {
+    els.searchResults.hidden = true;
+    return;
+  }
+
+  const matches = filteredTopics();
+  els.searchResults.hidden = false;
+  els.searchResultCount.textContent = `找到 ${matches.length} 道 P2 题目`;
+  if (!matches.length) {
+    const empty = document.createElement('p');
+    empty.className = 'search-empty';
+    empty.textContent = '没有找到匹配题目，试试更短的关键词。';
+    els.searchResultList.append(empty);
+    return;
+  }
+
+  matches.forEach((topic) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'search-result';
+    button.dataset.topicId = topic.id;
+    button.setAttribute('role', 'option');
+
+    const copy = document.createElement('span');
+    copy.className = 'search-result-copy';
+    const title = document.createElement('strong');
+    title.textContent = topic.title;
+    const summary = document.createElement('small');
+    summary.textContent = topic.prompt.split('You should say:')[0].trim();
+    copy.append(title, summary);
+
+    const meta = document.createElement('span');
+    meta.className = `search-result-meta${topic.category === 'retained' ? ' is-retained' : ''}`;
+    meta.textContent = `${topic.category === 'new' ? '新题' : '保留题'} · ${topic.part3.length} 条 P3`;
+    button.append(copy, meta);
+    els.searchResultList.append(button);
+  });
+}
+
+function chooseSearchTopic(topicId) {
+  const topic = state.bank.find((item) => item.id === topicId);
+  if (!topic) return;
+
+  const pool = filteredTopics();
+  state.topic = topic;
+  state.p2RoundTotal = pool.length;
+  state.p2Bag = shuffle(pool.filter((item) => item.id !== topicId).map((item) => item.id));
+  state.poolChanged = false;
+  state.p3Bag = shuffle(topic.part3.map((_, index) => index));
+  state.seenP3 = new Set();
+  state.activeP3 = null;
+  state.lastP3 = null;
+  resetTimer();
+  startPracticeSession(topic);
+  renderTopic();
+  renderP3();
+  els.searchResults.hidden = true;
+}
+
+function formatTime(seconds) {
+  const minutes = Math.floor(seconds / 60);
+  const remainder = seconds % 60;
+  return `${String(minutes).padStart(2, '0')}:${String(remainder).padStart(2, '0')}`;
+}
+
+function timerElapsedSeconds() {
+  if (state.timerPhase === 'prep') return Math.max(0, Math.min(60, 60 - state.timerRemaining));
+  if (state.timerPhase === 'speak') return Math.max(60, Math.min(180, 180 - state.timerRemaining));
+  return state.timerPhase === 'done' ? 180 : 0;
+}
+
+function renderTimer() {
+  const phaseLabels = {
+    idle: '准备阶段',
+    prep: '准备阶段',
+    speak: '口述阶段',
+    done: '练习完成',
+  };
+  const remaining = state.timerRemaining;
+  const elapsed = timerElapsedSeconds();
+  const progress = (elapsed / 180) * 100;
+
+  els.timerPanel.dataset.phase = state.timerPhase;
+  els.timerPhase.textContent = phaseLabels[state.timerPhase];
+  els.timerClock.textContent = formatTime(remaining);
+  els.timerProgress.style.width = `${progress}%`;
+  els.timerScrubber.value = String(elapsed);
+  els.timerScrubber.disabled = !state.topic;
+  els.timerToggle.disabled = !state.topic;
+  els.timerReset.disabled = !state.topic;
+  if (state.timerPhase === 'done') {
+    els.timerToggle.textContent = '再练一次';
+  } else if (state.timerRunning) {
+    els.timerToggle.textContent = '暂停';
+  } else if (state.timerPhase === 'idle') {
+    els.timerToggle.textContent = '开始计时';
+  } else {
+    els.timerToggle.textContent = '继续';
+  }
+}
+
+function clearTimerInterval() {
+  if (state.timerInterval !== null) {
+    window.clearInterval(state.timerInterval);
+    state.timerInterval = null;
+  }
+}
+
+function resetTimer() {
+  clearTimerInterval();
+  state.timerPhase = 'idle';
+  state.timerRemaining = 60;
+  state.timerDeadline = null;
+  state.timerRunning = false;
+  renderTimer();
+}
+
+function finishTimerPhase() {
+  if (state.timerPhase === 'prep') {
+    state.timerPhase = 'speak';
+    state.timerRemaining = 120;
+    state.timerDeadline = Date.now() + 120000;
+    showToast('准备时间结束，开始 2 分钟口述。');
+    return;
+  }
+  clearTimerInterval();
+  state.timerPhase = 'done';
+  state.timerRemaining = 0;
+  state.timerDeadline = null;
+  state.timerRunning = false;
+  showToast('2 分钟口述结束，练习完成。');
+}
+
+function tickTimer() {
+  if (!state.timerRunning || state.timerDeadline === null) return;
+  state.timerRemaining = Math.max(0, Math.ceil((state.timerDeadline - Date.now()) / 1000));
+  if (state.timerRemaining === 0) finishTimerPhase();
+  renderTimer();
+}
+
+function seekTimer() {
+  if (!state.topic) return;
+  const elapsed = Math.max(0, Math.min(180, Number(els.timerScrubber.value) || 0));
+  if (elapsed >= 180) {
+    state.timerPhase = 'done';
+    state.timerRemaining = 0;
+    state.timerDeadline = null;
+    state.timerRunning = false;
+    clearTimerInterval();
+    showToast('已跳到练习结束。');
+    renderTimer();
+    return;
+  }
+
+  if (elapsed < 60) {
+    state.timerPhase = 'prep';
+    state.timerRemaining = 60 - elapsed;
+  } else {
+    state.timerPhase = 'speak';
+    state.timerRemaining = 180 - elapsed;
+  }
+  if (state.timerRunning) state.timerDeadline = Date.now() + state.timerRemaining * 1000;
+  renderTimer();
+}
+
+function toggleTimer() {
+  if (!state.topic) return;
+  if (state.timerRunning) {
+    state.timerRemaining = Math.max(0, Math.ceil((state.timerDeadline - Date.now()) / 1000));
+    state.timerDeadline = null;
+    state.timerRunning = false;
+    clearTimerInterval();
+    renderTimer();
+    return;
+  }
+  if (state.timerPhase === 'idle' || state.timerPhase === 'done') {
+    state.timerPhase = 'prep';
+    state.timerRemaining = 60;
+  }
+  state.timerRunning = true;
+  state.timerDeadline = Date.now() + state.timerRemaining * 1000;
+  clearTimerInterval();
+  state.timerInterval = window.setInterval(tickTimer, 200);
+  renderTimer();
+}
+
+function splitCuePoints(text) {
+  const boundary = /\s+(?=(?:Who|What|When|Where|Why|How|Which|In what|In which|Whether|And\s+(?:explain|how|why|what|where|when|who|whether))\b)/g;
+  return text.split(boundary).map((point) => point.trim()).filter(Boolean);
+}
+
+function renderPrompt(prompt) {
+  els.prompt.replaceChildren();
+  const cueMarker = /\bYou should say[:：]/i;
+  const match = prompt.match(cueMarker);
+  if (!match || match.index === undefined) {
+    const paragraph = document.createElement('p');
+    paragraph.className = 'prompt-lead';
+    paragraph.textContent = prompt;
+    els.prompt.append(paragraph);
+    return;
+  }
+
+  const lead = document.createElement('p');
+  lead.className = 'prompt-lead';
+  lead.textContent = prompt.slice(0, match.index).trim();
+  const cue = document.createElement('div');
+  cue.className = 'cue-block';
+  const label = document.createElement('span');
+  label.className = 'cue-label';
+  label.textContent = 'You should say';
+  const list = document.createElement('ul');
+  list.className = 'cue-list';
+  const cueText = prompt.slice(match.index + match[0].length).trim();
+  splitCuePoints(cueText).forEach((point) => {
+    const item = document.createElement('li');
+    item.textContent = point;
+    list.append(item);
+  });
+  cue.append(label, list);
+  els.prompt.append(lead, cue);
+}
+
+function renderTopic() {
+  if (!state.topic) return;
+  const topic = state.topic;
+  const categoryName = topic.category === 'new' ? '9月在考新题' : '9月在考保留题';
+  const categoryItems = state.bank.filter((item) => item.category === topic.category);
+  els.topicCategory.textContent = categoryName;
+  els.topicCategory.classList.toggle('is-retained', topic.category === 'retained');
+  els.topicNumber.textContent = `${String(topic.number).padStart(2, '0')} / ${categoryItems.length}`;
+  els.topicTitle.textContent = topic.title;
+  els.p2Round.textContent = `${state.p2RoundTotal - state.p2Bag.length} / ${state.p2RoundTotal} 本轮已抽`;
+  renderPrompt(topic.prompt);
+  renderCurrentPractice();
+  els.p3Topic.textContent = topic.title;
+  els.drawP3.disabled = false;
+  els.resetP3.disabled = false;
+}
+
+function renderP3() {
+  if (!state.topic) {
+    els.p3Index.textContent = 'QUESTION —';
+    els.p3Question.textContent = '抽出 Part 2 后，这里会逐条出现对应的 Part 3 问题。';
+    els.p3Question.classList.add('is-empty');
+    els.p3Count.textContent = '0 / 0 条已抽';
+    els.p3Progress.style.width = '0%';
+    els.p3Topic.textContent = '等待抽取 P2';
+    els.drawP3.disabled = true;
+    els.resetP3.disabled = true;
+    return;
+  }
+
+  const total = state.topic.part3.length;
+  const count = state.seenP3.size;
+  if (state.activeP3 === null) {
+    els.p3Index.textContent = `QUESTION — / ${String(total).padStart(2, '0')}`;
+    els.p3Question.textContent = '点击「抽一条 P3」开始练习，这里的问题都只对应当前 P2。';
+    els.p3Question.classList.add('is-empty');
+  } else {
+    els.p3Index.textContent = `QUESTION ${String(state.activeP3 + 1).padStart(2, '0')} / ${String(total).padStart(2, '0')}`;
+    els.p3Question.textContent = state.topic.part3[state.activeP3];
+    els.p3Question.classList.remove('is-empty');
+  }
+  els.p3Count.textContent = `${count} / ${total} 条已抽`;
+  els.p3Progress.style.width = `${total ? (count / total) * 100 : 0}%`;
+  els.p3Topic.textContent = state.topic.title;
+}
+
+function drawP2() {
+  const pool = filteredTopics();
+  if (!pool.length) {
+    showToast('没有匹配的题目，试试其他关键词或题库分类。');
+    return;
+  }
+
+  let startedNewRound = false;
+  const availableIds = new Set(pool.map((topic) => topic.id));
+  state.p2Bag = state.p2Bag.filter((id) => availableIds.has(id));
+  if (!state.p2Bag.length) {
+    state.p2RoundTotal = pool.length;
+    startedNewRound = Boolean(state.topic) && !state.poolChanged;
+    state.p2Bag = shuffle(pool.map((topic) => topic.id));
+    state.poolChanged = false;
+    if (state.topic && pool.length > 1 && state.p2Bag[state.p2Bag.length - 1] === state.topic.id) {
+      const swapIndex = state.p2Bag.findIndex((id) => id !== state.topic.id);
+      [state.p2Bag[state.p2Bag.length - 1], state.p2Bag[swapIndex]] = [state.p2Bag[swapIndex], state.p2Bag[state.p2Bag.length - 1]];
+    }
+  }
+
+  const nextId = state.p2Bag.pop();
+  state.topic = state.bank.find((topic) => topic.id === nextId);
+  resetTimer();
+  state.p3Bag = shuffle(state.topic.part3.map((_, index) => index));
+  state.seenP3 = new Set();
+  state.activeP3 = null;
+  state.lastP3 = null;
+  startPracticeSession(state.topic);
+  renderTopic();
+  renderP3();
+  if (startedNewRound) showToast('本轮 P2 已抽完，已自动开始新一轮。');
+}
+
+function drawP3() {
+  if (!state.topic) return;
+  const total = state.topic.part3.length;
+  if (!state.p3Bag.length) {
+    state.p3Bag = shuffle(state.topic.part3.map((_, index) => index));
+    if (total > 1 && state.p3Bag[state.p3Bag.length - 1] === state.lastP3) {
+      const swapIndex = state.p3Bag.findIndex((index) => index !== state.lastP3);
+      [state.p3Bag[state.p3Bag.length - 1], state.p3Bag[swapIndex]] = [state.p3Bag[swapIndex], state.p3Bag[state.p3Bag.length - 1]];
+    }
+    state.seenP3.clear();
+    showToast('当前主题的 P3 已全部抽过，开始新一轮。');
+  }
+  const index = state.p3Bag.pop();
+  state.activeP3 = index;
+  state.lastP3 = index;
+  state.seenP3.add(index);
+  renderP3();
+}
+
+function resetP3() {
+  if (!state.topic) return;
+  state.p3Bag = shuffle(state.topic.part3.map((_, index) => index));
+  state.seenP3.clear();
+  state.activeP3 = null;
+  state.lastP3 = null;
+  renderP3();
+  showToast('已重置当前 P2 的 P3 抽题进度。');
+}
+
+function updateCounts() {
+  const all = state.bank.length;
+  const fresh = state.bank.filter((topic) => topic.category === 'new').length;
+  const retained = state.bank.filter((topic) => topic.category === 'retained').length;
+  const p3Total = state.bank.reduce((sum, topic) => sum + topic.part3.length, 0);
+  els.statTopics.textContent = all;
+  els.statP3.textContent = p3Total;
+  els.countAll.textContent = all;
+  els.countNew.textContent = fresh;
+  els.countRetained.textContent = retained;
+}
+
+function setFilter(filter) {
+  state.filter = filter;
+  state.p2Bag = [];
+  state.poolChanged = true;
+  document.querySelectorAll('.filter-tab').forEach((button) => {
+    const active = button.dataset.filter === filter;
+    button.classList.toggle('is-active', active);
+    button.setAttribute('aria-pressed', String(active));
+  });
+  renderSearchResults();
+}
+
+function init() {
+  loadPracticeHistory();
+  const bankPromise = Array.isArray(window.IELTS_QUESTION_BANK)
+    ? Promise.resolve(window.IELTS_QUESTION_BANK)
+    : fetch('./question-bank.json').then((response) => {
+      if (!response.ok) throw new Error('题库读取失败');
+      return response.json();
+    });
+
+  bankPromise
+    .then((bank) => {
+      state.bank = bank;
+      els.drawP2.disabled = false;
+      updateCounts();
+      renderP3();
+      renderSearchResults();
+    })
+    .catch(() => {
+      els.topicTitle.textContent = '题库暂时无法载入';
+      els.prompt.textContent = '请通过本地预览打开应用，并确认 question-bank.json 与页面文件放在同一目录。';
+      els.drawP2.disabled = true;
+      showToast('题库加载失败，请检查题库数据文件。');
+    });
+
+  els.drawP2.addEventListener('click', drawP2);
+  els.rateGood.addEventListener('click', () => setPracticeRating('good'));
+  els.ratePractice.addEventListener('click', () => setPracticeRating('practice'));
+  els.searchResults.addEventListener('click', (event) => {
+    const option = event.target.closest('[data-topic-id]');
+    if (option) chooseSearchTopic(option.dataset.topicId);
+  });
+  els.timerToggle.addEventListener('click', toggleTimer);
+  els.timerScrubber.addEventListener('input', seekTimer);
+  els.timerReset.addEventListener('click', () => {
+    resetTimer();
+    showToast('计时器已重置到 1 分钟准备阶段。');
+  });
+  els.drawP3.addEventListener('click', drawP3);
+  els.resetP3.addEventListener('click', resetP3);
+  document.querySelectorAll('.filter-tab').forEach((button) => {
+    button.setAttribute('aria-pressed', String(button.classList.contains('is-active')));
+    button.addEventListener('click', () => setFilter(button.dataset.filter));
+  });
+  els.search.addEventListener('input', () => {
+    state.search = els.search.value;
+    state.p2Bag = [];
+    state.poolChanged = true;
+    renderSearchResults();
+  });
+  renderTimer();
+  document.addEventListener('keydown', (event) => {
+    if (event.key === '/' && document.activeElement !== els.search && !event.metaKey && !event.ctrlKey && !event.altKey) {
+      event.preventDefault();
+      els.search.focus();
+    }
+    if (event.key === 'Escape' && document.activeElement === els.search) {
+      els.search.value = '';
+      state.search = '';
+      state.p2Bag = [];
+      state.poolChanged = true;
+      renderSearchResults();
+      els.search.blur();
+    }
+  });
+}
+
+init();
+
+  </script>
+</body>
+</html>
